@@ -2,11 +2,15 @@
 
 Predict siRNA inhibition from duplex sequences, chemical modifications, and concentration.
 
+## Web interface
+
+Open [www.dosiknit.com](http://www.dosiknit.com/) to enter siRNA duplexes, explore dose curves, and compare candidates.
+
+## Local installation
+
 The Task 1 predictor uses one [DosiKnit architecture](dosiknit/model.py). It loads 15 checkpoints (five folds × three seeds) and reports their mean predicted inhibition at each concentration. The local web interface is build `20261120-v18`.
 
 [Download the model weights and checksums for v0.1.1](https://github.com/DaXiangBio/DosiKnit/releases/tag/v0.1.1).
-
-## Installation
 
 Python 3.10 · Linux · CPU
 
@@ -45,14 +49,13 @@ For JSON input and output:
 python predict.py predict --input examples/apoc3.json --output predictions.json
 ```
 
-## Web interface
+## Run the web interface locally
 
 ```bash
 python predict.py serve
 ```
 
-Open [localhost:8765](http://127.0.0.1:8765) to edit duplexes, explore dose curves,
-and compare candidates. Use `--port 8767` if the default port is occupied.
+Open [localhost:8765](http://127.0.0.1:8765) in your browser. Use `--port 8767` if the default port is occupied.
 For a remote server, forward the selected port over SSH.
 
 ## Your own sequences
