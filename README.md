@@ -2,9 +2,9 @@
 
 Predict siRNA inhibition from duplex sequences, chemical modifications, and concentration.
 
-This release provides the frozen Task 1 inference ensemble (three seeds × five folds) and its local web interface (build `20261120-v18`).
+The Task 1 predictor uses one [DosiKnit architecture](dosiknit/model.py). It loads 15 checkpoints (five folds × three seeds) and reports their mean predicted inhibition at each concentration. The local web interface is build `20261120-v18`.
 
-[Download the model weights and checksums for v0.1.0](https://github.com/DaXiangBio/DosiKnit/releases/tag/v0.1.0).
+[Download the model weights and checksums for v0.1.1](https://github.com/DaXiangBio/DosiKnit/releases/tag/v0.1.1).
 
 ## Installation
 

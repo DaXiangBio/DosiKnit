@@ -86,7 +86,7 @@ class ChemistryVocabulary:
         return cls(components, sorted(combinations))
 
     def to_dict(self):
-        return {"schema": "crossrna_chemistry_v2", "components": self.components,
+        return {"schema": "dosiknit_chemistry_v2", "components": self.components,
                 "combinations": self.combinations, "component_padding_id": 0,
                 "combination_padding_id": 0, "unseen_combination_id": 1,
                 "annotation_states": STATES,
@@ -94,7 +94,7 @@ class ChemistryVocabulary:
 
     @classmethod
     def from_dict(cls, value):
-        if value.get("schema") != "crossrna_chemistry_v2":
+        if value.get("schema") not in {"dosiknit_chemistry_v2", "crossrna_chemistry_v2"}:
             raise ValueError("incompatible chemistry registry")
         return cls(value["components"], value["combinations"])
 

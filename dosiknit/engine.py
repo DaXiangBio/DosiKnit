@@ -12,7 +12,7 @@ import numpy as np
 import torch
 from rdkit import Chem
 from rdkit.Chem import MACCSkeys
-from ._model.crossrna.chemistry import ChemistryVocabulary
+from .chemistry import ChemistryVocabulary
 from .model import DosiKnitModel
 from .schema import BY_COMPONENT, chemistry_hash, model_record, warnings_for
 
