@@ -1,5 +1,5 @@
 """Dose-aware prediction for chemically modified siRNA duplexes."""
-__version__ = '0.1.1'
+__version__ = '0.1.2'
 
 
 def predict(request, **resource_options):

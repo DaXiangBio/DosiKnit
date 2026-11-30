@@ -3,9 +3,9 @@
   "ui_build": "20261120-v18",
   "original_application": "fig5_live_app_20261117",
   "chemistry_source_sha256": "f752153ec579e209cfa1ae4436434ac87efb03b5a6f1ab6af0ab9b473198453e",
-  "version": "0.1.1",
-  "previous_source_manifest": "https://github.com/DaXiangBio/DosiKnit/blob/8e0c2b3ae0e9310bbdf0f80c1383670f5b173080/dosiknit/data/source_provenance.json",
-  "changes": "Consolidated the frozen inference architecture and relocated the chemistry vocabulary. The fold-specific component and combination indices and the pretrained model tensors are preserved.",
+  "version": "0.1.2",
+  "previous_source_manifest": "https://github.com/DaXiangBio/DosiKnit/blob/v0.1.1/dosiknit/data/source_provenance.json",
+  "changes": "Updated distribution notices and grouped the licenses for bundled third-party materials. The inference architecture, vocabularies and pretrained tensors match v0.1.1.",
   "files": {
     "dosiknit/model.py": "c4bd357c89ecbcf73cc877b6abbff0ef3374c946913832c11fdec9fb15012684",
     "dosiknit/chemistry.py": "9572f12ebe07755c47b76c6737027a5de28188a9390a1d28d68b35ee41532978",

@@ -10,7 +10,7 @@ Open [www.dosiknit.com](http://www.dosiknit.com/) to enter siRNA duplexes, explo
 
 The Task 1 predictor uses one [DosiKnit architecture](dosiknit/model.py). It loads 15 checkpoints (five folds × three seeds) and reports their mean predicted inhibition at each concentration. The local web interface is build `20261120-v18`.
 
-[Download the model weights and checksums for v0.1.1](https://github.com/DaXiangBio/DosiKnit/releases/tag/v0.1.1).
+[Download the model weights and checksums for v0.1.2](https://github.com/DaXiangBio/DosiKnit/releases/tag/v0.1.2).
 
 Python 3.10 · Linux · CPU
 
