@@ -69,6 +69,4 @@ Run `python predict.py --help` for available commands.
 
 ## License
 
-The DosiKnit inference code and the 15 DosiKnit model checkpoints in this release are licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`). Copyright © 2026 DosiKnit contributors.
-
-Earlier distributions retain their [MIT](dosiknit/data/licenses/DosiKnit-prior-MIT.txt) and [Apache-2.0](dosiknit/data/licenses/Apache-2.0.txt) notices. RNA-FM retains its upstream MIT license. The [third-party notices](dosiknit/data/THIRD_PARTY_NOTICES.txt) document the terms for the other components and reference materials.
+DosiKnit inference code and the 15 DosiKnit model checkpoints are licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
