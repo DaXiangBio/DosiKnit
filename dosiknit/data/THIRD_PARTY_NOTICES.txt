@@ -1,9 +1,11 @@
 DosiKnit third-party notices
 
-DosiKnit code and DosiKnit checkpoints in this release are distributed under
-Apache License 2.0. Copyright (c) 2026 DosiKnit contributors.
-The MIT notice from the earlier distribution is in licenses/DosiKnit-prior-MIT.txt.
-Third-party materials retain their respective licenses.
+DosiKnit inference code and the 15 DosiKnit checkpoints in this release are
+licensed under the GNU Affero General Public License, version 3 only
+(SPDX-License-Identifier: AGPL-3.0-only). See LICENSE at the repository root.
+Copyright (c) 2026 DosiKnit contributors.
+Earlier DosiKnit distributions retain the notices in licenses/DosiKnit-prior-MIT.txt
+and licenses/Apache-2.0.txt. Third-party materials retain their respective terms.
 
 RNA-FM
 Upstream: https://github.com/ml4bio/RNA-FM
