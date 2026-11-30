@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.pt
+*.pth
+*.ckpt
+*.zip
+runtime/
+weights/
+.cache/
+predictions.csv
+predictions.json

@@ -1,0 +1,50 @@
+DosiKnit third-party notices
+
+DosiKnit code and DosiKnit checkpoints in this release are distributed under
+Apache License 2.0. Copyright (c) 2026 DosiKnit contributors.
+The MIT notice from the earlier distribution is in licenses/DosiKnit-prior-MIT.txt.
+Third-party materials retain their respective licenses.
+
+RNA-FM
+Upstream: https://github.com/ml4bio/RNA-FM
+Python distribution used: rna-fm 0.2.2
+MIT License, Copyright (c) 2022 Jiayang Chen.
+Full license: licenses/RNA-FM-MIT.txt.
+RNA-FM_pretrained.pth is distributed separately, unchanged, with SHA256:
+5b5d7d87b37c291ef42c140ef9edf7aea29f255fa2a4fd435f776c52e93d5e99
+The dependency also contains upstream fair-esm/Meta code and its notices; these
+remain in the installed upstream package. DosiKnit does not vendor that package.
+
+Chemical fragment dictionary
+Upstream: https://github.com/tanwenchong/ENsiRNA
+File: comparision/Cm-siRPred/data/mod_utils.py
+https://github.com/tanwenchong/ENsiRNA/blob/main/comparision/Cm-siRPred/data/mod_utils.py
+The upstream README states Apache License 2.0:
+https://github.com/tanwenchong/ENsiRNA#license
+Full license: licenses/Apache-2.0.txt.
+This release extracts the mod_smile literal table into chemistry_fragments.json.
+The SMILES strings are unchanged from the locally frozen source; this is a
+format conversion, not a chemical correction. The source-file SHA256 is stored
+in chemistry_fragments.json. The upstream model code is not bundled as a baseline.
+Attribution: ENsiRNA and Cm-siRPred authors/contributors.
+
+Human reference tables
+MANE Select v1.5 (GRCh38), NCBI RefSeq / Ensembl MANE project:
+https://www.ncbi.nlm.nih.gov/refseq/MANE/
+Exact source URLs/checksums: web/data/mane_select_v1_5.json (relative to repository root).
+The included table is the frozen application derivative used for transcript
+matching. No sequence predictions or training labels are substituted for it.
+HGNC gene names and aliases:
+https://www.genenames.org/
+https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+The included hgnc_search.tsv.gz is the frozen search-table derivative, not a
+claim to contain the latest HGNC update. These references retain upstream terms.
+
+Europe PMC
+https://europepmc.org/RestfulWebService
+The optional literature lookup queries the upstream API at runtime. No retrieved
+articles are redistributed with this package.
+
+Other installed dependencies
+PyTorch, NumPy, RDKit, pandas, SciPy and scikit-learn are installed separately
+using requirements.txt. Their original license notices remain with their packages.

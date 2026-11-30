@@ -1,0 +1,144 @@
+{
+  "version": "NO_CONTEXT-task1-15-model-20261117",
+  "models": [
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 1,
+      "seed": 20260913,
+      "checkpoint": "task1/fold_1/seed_20260913.pt",
+      "sha256": "ed7328662aecce062251ed31265c213cf3e8a4fd5d3db796f68aea6a1d374444",
+      "bytes": 2953650
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 1,
+      "seed": 20260914,
+      "checkpoint": "task1/fold_1/seed_20260914.pt",
+      "sha256": "e5e73dbead84889ba96563cecef4a8539aa87ffbbdfa0a2d2980dcb975b30b07",
+      "bytes": 2953650
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 1,
+      "seed": 20260915,
+      "checkpoint": "task1/fold_1/seed_20260915.pt",
+      "sha256": "3b82aff7b27a6cadfdecd614b3dad240172088268d3bf494d9c05e7cd0583a66",
+      "bytes": 2953650
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 2,
+      "seed": 20260913,
+      "checkpoint": "task1/fold_2/seed_20260913.pt",
+      "sha256": "3956d89fef045aac5b676124e58301c693e675ca8b13337b94fb68345475302b",
+      "bytes": 2946994
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 2,
+      "seed": 20260914,
+      "checkpoint": "task1/fold_2/seed_20260914.pt",
+      "sha256": "1e1fa0127a435bdd20e2321d2c9cdca8193589fb26e1400d19e60193b3093a5d",
+      "bytes": 2946994
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 2,
+      "seed": 20260915,
+      "checkpoint": "task1/fold_2/seed_20260915.pt",
+      "sha256": "8212b144db4af0d69965c723a3faccee2428db70fc17d1b366170dd426029a2c",
+      "bytes": 2946994
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 3,
+      "seed": 20260913,
+      "checkpoint": "task1/fold_3/seed_20260913.pt",
+      "sha256": "11003200a66fb8810871c3679f31b8e7e1e1dd71d981e0fb84169778492a55f0",
+      "bytes": 2949554
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 3,
+      "seed": 20260914,
+      "checkpoint": "task1/fold_3/seed_20260914.pt",
+      "sha256": "7cbc0f1e3482ac54f6ecc8b364a52e021097c99ff0781f2ad2561997477be8a8",
+      "bytes": 2949554
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 3,
+      "seed": 20260915,
+      "checkpoint": "task1/fold_3/seed_20260915.pt",
+      "sha256": "2252716866b36911b45902a6239dc9dcfaa5335c39d713ebc3d0b009af5a5dfb",
+      "bytes": 2949554
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 4,
+      "seed": 20260913,
+      "checkpoint": "task1/fold_4/seed_20260913.pt",
+      "sha256": "ca5510fa892ff6ee7c4e4bef2b29dff0388116f10f38434b69025e6fad166d74",
+      "bytes": 2949042
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 4,
+      "seed": 20260914,
+      "checkpoint": "task1/fold_4/seed_20260914.pt",
+      "sha256": "89da4066da13cca5651104693bfada62c05dcbb236a84d155883d47c432d8fc7",
+      "bytes": 2949042
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 4,
+      "seed": 20260915,
+      "checkpoint": "task1/fold_4/seed_20260915.pt",
+      "sha256": "c1bcd91e9f9970da8833049b314750762d6314cffdd968a2662ccd81a93b4a96",
+      "bytes": 2949042
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 5,
+      "seed": 20260913,
+      "checkpoint": "task1/fold_5/seed_20260913.pt",
+      "sha256": "6770a81c79a1be09981760cd4ae665ff0cb2276cefd42b4d759f72637889bbdd",
+      "bytes": 2951602
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 5,
+      "seed": 20260914,
+      "checkpoint": "task1/fold_5/seed_20260914.pt",
+      "sha256": "a579c69a10277ed714865b4ec1f77c6e238c10d86b7da32592870635c158c63e",
+      "bytes": 2951602
+    },
+    {
+      "arm": "NO_CONTEXT",
+      "task": "task1_new_guide",
+      "fold": 5,
+      "seed": 20260915,
+      "checkpoint": "task1/fold_5/seed_20260915.pt",
+      "sha256": "1578ab00177385a8b25e7581631e732b2914a9533ac4668ad91ba500849678b3",
+      "bytes": 2951602
+    }
+  ],
+  "rnafm": "RNA-FM_pretrained.pth",
+  "rnafm_sha256": "5b5d7d87b37c291ef42c140ef9edf7aea29f255fa2a4fd435f776c52e93d5e99",
+  "rnafm_bytes": 1194424423,
+  "rnafm_upstream": "https://github.com/ml4bio/RNA-FM"
+}

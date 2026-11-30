@@ -1,0 +1,8 @@
+# Python 3.10. Install the CPU PyTorch wheel first; see README.
+torch==2.2.2
+numpy==1.26.4
+rdkit==2026.3.4
+rna-fm==0.2.2
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
