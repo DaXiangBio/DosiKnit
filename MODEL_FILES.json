@@ -1,0 +1,29 @@
+{
+  "package_version": "0.2.0",
+  "model_version": "NO_CONTEXT-task1-15-model-20261117",
+  "checkpoint_count": 15,
+  "weights_release": "v0.1.2",
+  "files": [
+    {
+      "name": "DosiKnit_task1_weights.zip",
+      "url": "https://github.com/DaXiangBio/DosiKnit/releases/download/v0.1.2/DosiKnit_task1_weights.zip",
+      "bytes": 40634383,
+      "sha256": "1df588181f9cc229690624e015e7ff52dc613de4bed2566b84c107eb6c26d5ac",
+      "license": "AGPL-3.0-only"
+    },
+    {
+      "name": "RNA-FM_pretrained.pth",
+      "url": "https://github.com/DaXiangBio/DosiKnit/releases/download/v0.1.2/RNA-FM_pretrained.pth",
+      "bytes": 1194424423,
+      "sha256": "5b5d7d87b37c291ef42c140ef9edf7aea29f255fa2a4fd435f776c52e93d5e99",
+      "license": "MIT"
+    },
+    {
+      "name": "RNA-FM_LICENSE.txt",
+      "url": "https://github.com/DaXiangBio/DosiKnit/releases/download/v0.1.2/RNA-FM_LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "b0809e99b532fdf51660f5a3d2a9010ed09d15aef0d131ad80fe80c2291a4fba",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,21 +1,30 @@
 {
   "model": "NO_CONTEXT-task1-15-model-20261117",
-  "ui_build": "20261120-v18",
   "original_application": "fig5_live_app_20261117",
   "chemistry_source_sha256": "f752153ec579e209cfa1ae4436434ac87efb03b5a6f1ab6af0ab9b473198453e",
-  "version": "0.1.2",
-  "previous_source_manifest": "https://github.com/DaXiangBio/DosiKnit/blob/v0.1.1/dosiknit/data/source_provenance.json",
-  "changes": "Updated distribution notices and grouped the licenses for bundled third-party materials. The inference architecture, vocabularies and pretrained tensors match v0.1.1.",
+  "version": "0.2.0",
+  "previous_source_manifest": "https://github.com/DaXiangBio/DosiKnit/blob/v0.1.2/dosiknit/data/source_provenance.json",
+  "changes": "Removed the legacy web bundle, web-only reference tables, unused archived example, and serve command. Frozen inference code, preprocessing, vocabularies, configuration, checkpoint manifest, and weights are unchanged from v0.1.2.",
   "files": {
-    "dosiknit/model.py": "c4bd357c89ecbcf73cc877b6abbff0ef3374c946913832c11fdec9fb15012684",
     "dosiknit/chemistry.py": "9572f12ebe07755c47b76c6737027a5de28188a9390a1d28d68b35ee41532978",
-    "dosiknit/engine.py": "ff46de31d472b39cdbe7ef0d04d5d2779c263355ecd9359c0ceebdd8515fe072",
+    "dosiknit/config.py": "f6c5ad3ee8f9a5f4279d605bfc16efcba6f4aebccc4a345366cd748341602e55",
+    "dosiknit/data/catalog.json": "16e59f949d9faf060f7a5b41deb610e043065f4ec99aa67b7577b5a445ffa0ce",
+    "dosiknit/data/chemistry_fragments.json": "1908925a964fcb7dfdf709f8a2d7a9bffa598885cdd7bf38fdab758168772ab1",
     "dosiknit/data/model_config.json": "80d5694d7200798dc2b1b9a576a7b8ec14ae177c74586389ebcc5c0a893bcefe",
     "dosiknit/data/model_manifest.json": "261a4a8b34a4bbbef3c0d11805b5bd4865ea59fc1693dc901806a4342b17bbaf",
+    "dosiknit/data/third_party_licenses/ENsiRNA-Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "dosiknit/data/third_party_licenses/RNA-FM-MIT.txt": "b0809e99b532fdf51660f5a3d2a9010ed09d15aef0d131ad80fe80c2291a4fba",
     "dosiknit/data/vocabulary_f1.json": "28e7ba0672b94eb0c373586bb4f46acc13cd6b154af76708788cbff654a67c60",
     "dosiknit/data/vocabulary_f2.json": "cefbe8c1181793c1b73ebbe783b4668f0d47d0521b889024ce11328f44b43467",
     "dosiknit/data/vocabulary_f3.json": "9de63045c9649095d4e46738c063199d03ad9a81ea08d4caadf7b053c57eeea1",
     "dosiknit/data/vocabulary_f4.json": "8709754ebbd1edadc16a5b0afe049df712e746c66e003e91441f85ad8e7d515b",
-    "dosiknit/data/vocabulary_f5.json": "a3522f6f69d260725f6f3e4e49d776d8828029081a1fdfb969abbef614603d2e"
-  }
+    "dosiknit/data/vocabulary_f5.json": "a3522f6f69d260725f6f3e4e49d776d8828029081a1fdfb969abbef614603d2e",
+    "dosiknit/engine.py": "ff46de31d472b39cdbe7ef0d04d5d2779c263355ecd9359c0ceebdd8515fe072",
+    "dosiknit/export.py": "bae00a27d28df537028c9424bcd1b73a2f665a086a2290f97ea60f6a711f4aed",
+    "dosiknit/model.py": "c4bd357c89ecbcf73cc877b6abbff0ef3374c946913832c11fdec9fb15012684",
+    "dosiknit/resources.py": "c3574c13387d19d3481665a9f025fbb575910a6d1d49516ee90ccea51055ba22",
+    "dosiknit/schema.py": "c604b2e848a8ccd8cf5d20aed9da1a76f3fb67543a2dcfc32723943d07ac6747"
+  },
+  "distribution": "model-and-batch-inference",
+  "web_server": "https://www.dosiknit.com/"
 }

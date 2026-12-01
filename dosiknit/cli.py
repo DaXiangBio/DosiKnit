@@ -1,4 +1,4 @@
-"""One command for resource setup, batch prediction, and the local web UI."""
+"""Resource setup, verification, and batch model inference."""
 import argparse
 import json
 import os
@@ -9,7 +9,9 @@ import zipfile
 
 
 def parser():
+    from . import __version__
     root = argparse.ArgumentParser(description='DosiKnit: dose-aware modified siRNA prediction (CPU).')
+    root.add_argument('--version', action='version', version=f'DosiKnit {__version__}')
     sub = root.add_subparsers(dest='command', required=True)
     setup = sub.add_parser('setup', help='Install and verify the separately downloaded weights.')
     setup.add_argument('--weights-archive', required=True, type=Path, help='DosiKnit_task1_weights.zip')
@@ -20,9 +22,7 @@ def parser():
     predict.add_argument('--input', required=True, type=Path)
     predict.add_argument('--doses', nargs='+', type=float, help='Concentrations in nM (required for CSV).')
     predict.add_argument('--output', required=True, type=Path, help='Output .csv or .json; JSON includes seed/model details.')
-    serve = sub.add_parser('serve', help='Open the local web service; no domain is required.')
-    serve.add_argument('--port', type=int, default=8765)
-    for cmd in [check, predict, serve]:
+    for cmd in [check, predict]:
         cmd.add_argument('--cache-dir', type=Path)
         cmd.add_argument('--weights-dir', type=Path)
         cmd.add_argument('--rnafm', type=Path, help='Override the installed RNA-FM weight path.')
@@ -43,14 +43,6 @@ def main(argv=None):
             if args.command == 'check':
                 from .resources import validate_resources
                 result = validate_resources(paths)
-            elif args.command == 'serve':
-                if not 0 <= args.port <= 65535:
-                    raise ValueError('Port must be between 0 and 65535.')
-                os.environ.update(DOSIKNIT_CACHE_DIR=str(paths['cache']),
-                                  DOSIKNIT_WEIGHTS_DIR=str(paths['weights']), DOSIKNIT_RNAFM=str(paths['rnafm']))
-                from web.server import main as serve
-                serve(['--port', str(args.port), '--device', 'cpu'])
-                return 0
             else:
                 from .schema import import_csv, normalize_request
                 if args.input.resolve() == args.output.resolve():

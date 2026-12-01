@@ -29,23 +29,6 @@ format conversion, not a chemical correction. The source-file SHA256 is stored
 in chemistry_fragments.json. The upstream model code is not bundled as a baseline.
 Attribution: ENsiRNA and Cm-siRPred authors/contributors.
 
-Human reference tables
-MANE Select v1.5 (GRCh38), NCBI RefSeq / Ensembl MANE project:
-https://www.ncbi.nlm.nih.gov/refseq/MANE/
-Exact source URLs/checksums: web/data/mane_select_v1_5.json (relative to repository root).
-The included table is the frozen application derivative used for transcript
-matching. No sequence predictions or training labels are substituted for it.
-HGNC gene names and aliases:
-https://www.genenames.org/
-https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
-The included hgnc_search.tsv.gz is the frozen search-table derivative, not a
-claim to contain the latest HGNC update. These references retain upstream terms.
-
-Europe PMC
-https://europepmc.org/RestfulWebService
-The optional literature lookup queries the upstream API at runtime. No retrieved
-articles are redistributed with this package.
-
 Other installed dependencies
 PyTorch, NumPy, RDKit, pandas, SciPy and scikit-learn are installed separately
 using requirements.txt. Their original license notices remain with their packages.
